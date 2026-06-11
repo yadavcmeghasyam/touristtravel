@@ -1,0 +1,69 @@
+/* Header - sticky top navigation */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: #5d6268;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.navList {
+  display: flex;
+  list-style: none;
+  gap: 0;
+}
+
+.navList li {
+  margin-left: 20px;
+}
+
+.navList li a {
+  text-decoration: none;
+  color: rgb(253, 249, 249);
+  font-weight: 500;
+}
+
+.navList li a:hover {
+  color: #98eab3;
+}
+
+.menuToggle {
+  font-size: 24px;
+  cursor: pointer;
+  display: none;
+}
+
+/* Responsive mobile menu */
+@media (max-width: 768px) {
+  .navList {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background: #0d6efd;
+    flex-direction: column;
+    width: 200px;
+    display: none;
+    padding: 20px;
+  }
+
+  .navList.show {
+    display: flex;
+  }
+
+  .navList li {
+    margin: 10px 0;
+  }
+
+  .menuToggle {
+    display: block;
+  }
+}

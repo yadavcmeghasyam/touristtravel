@@ -1,0 +1,39 @@
+.section {
+  width: 85%;
+  margin: 60px auto;
+  text-align: center;
+}
+
+.section h2 {
+  color: #2f855a;
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+}
+
+.cardRow {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 28%;
+  min-width: 200px;
+  padding: 25px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card h3 {
+  color: #2f855a;
+  margin-bottom: 8px;
+}

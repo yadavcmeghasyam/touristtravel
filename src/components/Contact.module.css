@@ -1,0 +1,60 @@
+.section {
+  padding: 60px 50px;
+  text-align: center;
+}
+
+.section h2 {
+  margin-bottom: 30px;
+  font-size: 32px;
+}
+
+.form {
+  max-width: 400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form input,
+.form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.form button {
+  padding: 10px;
+  border: none;
+  background: #0d6efd;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 15px;
+  transition: opacity 0.2s;
+}
+
+.form button:hover {
+  opacity: 0.9;
+}
+
+.optionBox {
+  text-align: left;
+  margin-top: 10px;
+}
+
+.optionBox p {
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.optionBox label {
+  display: block;
+  margin-bottom: 4px;
+}

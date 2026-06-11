@@ -1,0 +1,36 @@
+.hero {
+  height: 90vh;
+  background: url('https://img.freepik.com/free-photo/asian-young-happy-family-enjoy-vacation-beach-evening-dad-mom-kid-relax-playing-together-near-sea-when-silhouette-sunset-lifestyle-travel-holiday-vacation-summer-concept_7861-2443.jpg?semt=ais_user_personalization&w=740&q=80')
+    no-repeat center / cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: rgb(64, 61, 61);
+}
+
+.hero h1 {
+  font-size: 50px;
+}
+
+.hero p {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+.heroBtn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: none;
+  background: #6f4f1f;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: transform 0.2s;
+}
+
+.heroBtn:hover {
+  transform: scale(1.05);
+}

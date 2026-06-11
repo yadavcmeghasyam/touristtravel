@@ -1,0 +1,29 @@
+.pageSwitcher {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px;
+  background: #1a202c;
+}
+
+.pageSwitcher button {
+  padding: 8px 20px;
+  border: 2px solid #63b3ed;
+  background: transparent;
+  color: #63b3ed;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.pageSwitcher button:hover {
+  background: #63b3ed;
+  color: #1a202c;
+}
+
+.pageSwitcher button.active {
+  background: #63b3ed;
+  color: #1a202c;
+  font-weight: bold;
+}

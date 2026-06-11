@@ -1,0 +1,29 @@
+.section {
+  padding: 60px 50px;
+  text-align: center;
+}
+
+.section h2 {
+  margin-bottom: 30px;
+  font-size: 32px;
+}
+
+.services {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.serviceBox {
+  background: #0276a7;
+  color: white;
+  padding: 20px;
+  width: 200px;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.serviceBox:hover {
+  transform: scale(1.05);
+}
